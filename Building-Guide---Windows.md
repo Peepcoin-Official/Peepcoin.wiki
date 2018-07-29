@@ -13,12 +13,13 @@ graphical user interface.
 # Dependencies
 ------------
 ### Libraries you need to download separately and build:
+|   |      default path      |  Download-Link |
+|----------|:-------------:|------:|
+| OpenSSL  |  C:\deps\openssl-1.0.2n  | [OpenSSL](http://www.openssl.org/source/) |
+| Berkeley DB |    C:\deps\db-4.8.30.NC   |   [Berkeley DB](http://www.oracle.com/technology/software/products/berkeley-db/index.html) |
+| Boost | C:\deps\boost-1.64.0 |    [Boost](http://www.boost.org/users/download/) |
+| miniupnpc | C:\deps\miniupnpc  |    [Miniupnpc](http://miniupnp.tuxfamily.org/files/) |
 
-                default path               download
-* OpenSSL         C:\deps\openssl-1.0.2n        http://www.openssl.org/source/
-* Berkeley DB     C:\deps\db-4.8.30.NC          http://www.oracle.com/technology/software/products/berkeley-db/index.html
-* Boost           C:\deps\boost-1.64.0          http://www.boost.org/users/download/
-* miniupnpc       C:\deps\miniupnpc             http://miniupnp.tuxfamily.org/files/
 
 ### Their licenses:
 * OpenSSL        Old BSD license with the problematic advertising requirement
