@@ -52,10 +52,12 @@ Then go to **“SEND COINS”** page on your Peepcoin wallet, you will see an �
 If you see “Inputs…” follow the steps below:
 
 ![Step 1: Select "Inputs"](https://dapscoin.com/wp-content/uploads/2018/05/peepcoin-coin-control.png)
+_Step 1: Select "Inputs"_
 
 Once you select “Inputs” you will be sent to this window:
 
 ![Step 2: Click "Select all". Then right click and "COPY ADDRESS" you want to combine into.](https://dapscoin.com/wp-content/uploads/2018/05/peepcoin-coin-control2.png)
+_Step 2: Click "Select all". Then right click and "COPY ADDRESS" you want to combine into._
 
 Select “Select all”
 
@@ -63,12 +65,10 @@ Right click on “ADDRESS” and “COPY ADDRESS”
 
 Click “Ok”.
 
- 
-
 You will be back at the “Send Coins” screen:
 
  ![Step 3: Paste copied address into "Pay To:" and "Custom change address" section. Then Right-Click and copy "AFTER FEE" amount and paste into "AMOUNT"](https://dapscoin.com/wp-content/uploads/2018/05/peepcoin-coin-control3.png)
-
+_Step 3: Paste copied address into "Pay To:" and "Custom change address" section. Then Right-Click and copy "AFTER FEE" amount and paste into "AMOUNT"_
 
 
 Paste ADDRESS into “PAY TO:” and “CUSTOM CHANGE ADDRESS” spot
@@ -82,7 +82,7 @@ SEND transaction, enter PASSPHRASE when prompted
 Then go to your “Transactions” screen:
 
 ![Step 4: Check to see your recombination transaction happened properly](https://dapscoin.com/wp-content/uploads/2018/05/peepcoin-coin-control4.png)
-
+_Step 4: Check to see your recombination transaction happened properly_
 
 You will see “Payment to yourself” with the “amount” as a negative number, representing the fee you paid to recombine your coins.
 
