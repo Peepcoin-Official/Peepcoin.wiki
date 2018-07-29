@@ -5,3 +5,4 @@ Annual reward is 100%, Proof of Stake Version 1.0 .
 
 1. [Staking Guide](https://github.com/Peepcoin-Official/Peepcoin/wiki/Staking-Guide#general-staking-questions)
 2. [Building Guide - Windows](https://github.com/Peepcoin-Official/Peepcoin/wiki/Building-Guide---Windows)
+3. [Building Guide - Linux](https://github.com/Peepcoin-Official/Peepcoin/wiki/Building-Guide---Linux)
