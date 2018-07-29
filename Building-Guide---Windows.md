@@ -10,9 +10,9 @@ software written by Thomas Bernard.
 See readme-qt.rst for instructions on building Peepcoin QT, the
 graphical user interface.
 
-Dependencies
+# Dependencies
 ------------
-Libraries you need to download separately and build:
+### Libraries you need to download separately and build:
 
                 default path               download
 * OpenSSL         C:\deps\openssl-1.0.2n        http://www.openssl.org/source/
@@ -20,30 +20,27 @@ Libraries you need to download separately and build:
 * Boost           C:\deps\boost-1.64.0          http://www.boost.org/users/download/
 * miniupnpc       C:\deps\miniupnpc             http://miniupnp.tuxfamily.org/files/
 
-Their licenses:
-OpenSSL        Old BSD license with the problematic advertising requirement
-Berkeley DB    New BSD license with additional requirement that linked software must be free open source
-Boost          MIT-like license
-miniupnpc      New (3-clause) BSD license
+### Their licenses:
+* OpenSSL        Old BSD license with the problematic advertising requirement
+* Berkeley DB    New BSD license with additional requirement that linked software must be free open source
+* Boost          MIT-like license
+* miniupnpc      New (3-clause) BSD license
 
-Versions used in this release:
+### Versions used in this release:
 OpenSSL      1.0.2n
 Berkeley DB  4.8.30.NC
 Boost        1.64.0
 miniupnpc    1.6
 
-WINDOWS BUILD NOTES
-===================
-# PeepCoin-TheCoinForThePeople
 
-## Windows compilation guide
+# Windows compilation guide
 
-System requirements:
+## System requirements:
 
 7z for windows  : http://www.7-zip.org/
 
 Building System:
-Virtual Box + Win10 Eval Edition
+Virtual Box + Win10 
 
 (make sure no PATH variables are set besides the default one from windows)
 
